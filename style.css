@@ -1,0 +1,149 @@
+* { /* Selects all elements on the page */
+    margin: 0; /* Removes default outer spacing */
+    padding: 0; /* Removes default inner spacing */
+    box-sizing: border-box; /* Makes width/height include padding and border */
+    font-family: 'Segoe UI', sans-serif; /* Sets modern clean font */
+    }
+  
+  html { /* Styles the whole HTML document */
+  scroll-behavior: smooth; /* Enables smooth scrolling between sections */
+  }
+  
+  body { /* Styles the entire page background and text */
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #0b1320, #111827); /* Creates animated dark gradient background */
+  background-size: 400% 400%; /* Expands gradient for animation movement */
+  animation: bgMove 10s ease infinite; /* Runs background animation infinitely */
+  color: white; /* Sets default text color to white */
+  }
+  
+  @keyframes bgMove { /* Defines animation for background movement */
+  0% { background-position: 0% 50%; } /* Starting position of gradient */
+  50% { background-position: 100% 50%; } /* Middle movement position */
+  100% { background-position: 0% 50%; } /* Returns to start for looping */
+  }
+  
+  nav { /* Styles navigation bar */
+  display: flex; /* Places items in a row */
+  justify-content: space-between; /* Pushes items to opposite sides */
+  padding: 20px 50px; /* Adds spacing inside navbar */
+  background: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* Creates glass blur effect */
+  position: fixed; /* Fixes navbar at top */
+  width: 100%; /* Makes navbar full width */
+  top: 0; /* Sticks navbar to top */
+  z-index: 1000; /* Keeps navbar above all elements */
+  }
+  
+  nav h1 { /* Styles website name/logo */
+  color: #38bdf8; /* Cyan color */
+  letter-spacing: 2px; /* Spacing between letters */
+  }
+  
+  nav ul { /* Styles navigation list container */
+  display: flex; /* Places list items in a row */
+  list-style: none; /* Removes bullet points */
+  }
+  
+  nav ul li { /* Each navigation item */
+  margin-left: 25px; /* Adds space between links */
+  }
+  
+  nav ul li a { /* Navigation links */
+  color: white; /* Sets text color */
+  text-decoration: none; /* Removes underline */
+  transition: 0.3s; /* Smooth hover animation */
+  }
+  
+  nav ul li a:hover { /* Hover effect on links */
+  color: #38bdf8; /* Changes color on hover */
+  transform: scale(1.1); /* Slight zoom effect */
+  }
+  
+  section { /* Applies to all sections */
+  min-height: 100vh; /* Makes each section full screen height */
+  display: flex; /* Enables flex layout */
+  flex-direction: column; /* Stacks items vertically */
+  justify-content: center; /* Centers content vertically */
+  align-items: center; /* Centers content horizontally */
+  padding: 100px 20px; /* Adds spacing inside sections */
+  text-align: center; /* Centers text */
+  }
+  
+  #home h2 { /* Styles main heading in home section */
+  font-size: 50px; /* Makes text large */
+  background: linear-gradient(90deg, #38bdf8, #a78bfa); /* Gradient text effect */
+  -webkit-background-clip: text; /* Clips background to text */
+  -webkit-text-fill-color: transparent; /* Makes gradient visible inside text */
+  animation: floatText 3s ease-in-out infinite; /* Adds floating animation */
+  }
+  
+  @keyframes floatText { /* Defines floating animation */
+  0%, 100% { transform: translateY(0px); } /* Normal position */
+  50% { transform: translateY(-10px); } /* Moves text upward */
+  }
+  
+  section p, section ul { /* Styles paragraphs and lists inside sections */
+  margin-top: 20px; /* Adds spacing above */
+  font-size: 18px; /* Sets text size */
+  opacity: 0.9; /* Slight transparency for soft look */
+  }
+  
+  #skills ul { /* Styles skills container */
+  display: flex; /* Places skills in a row */
+  gap: 20px; /* Adds space between skill items */
+  margin-top: 20px; /* Adds top spacing */
+  }
+  
+  #skills li { /* Individual skill box */
+  background: rgba(255,255,255,0.1); /* Glass-like transparent background */
+  padding: 10px 20px; /* Inner spacing */
+  border-radius: 10px; /* Rounded corners */
+  backdrop-filter: blur(5px); /* Blur effect behind box */
+  transition: 0.3s; /* Smooth hover animation */
+  }
+  
+  #skills li:hover { /* Hover effect for skills */
+  transform: translateY(-10px) scale(1.1); /* Lifts and enlarges box */
+  background: #38bdf8; /* Changes background color */
+  color: black; /* Changes text color */
+  }
+  
+  .project { /* Styles project cards */
+  background: rgba(255,255,255,0.08); /* Transparent glass look */
+  padding: 20px; /* Inner spacing */
+  margin: 20px; /* Outer spacing */
+  border-radius: 15px; /* Rounded corners */
+  width: 300px; /* Fixed width */
+  transition: 0.4s; /* Smooth animation */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3); /* Shadow effect */
+  }
+  
+  .project:hover { /* Hover effect for projects */
+  transform: rotateY(10deg) scale(1.05); /* 3D tilt + zoom */
+  background: rgba(56,189,248,0.2); /* Glow color effect */
+  }
+  
+  #projects { /* Projects container layout */
+  display: flex; /* Places projects in row */
+  flex-wrap: wrap; /* Allows wrapping to next line */
+  justify-content: center; /* Centers project cards */
+  }
+  
+  .floating-btn { /* Floating download button */
+  position: fixed; /* Fixes button on screen */
+  bottom: 30px; /* Distance from bottom */
+  right: 30px; /* Distance from right */
+  background: linear-gradient(45deg, #38bdf8, #a78bfa); /* Gradient button */
+  color: black; /* Text color */
+  padding: 15px 20px; /* Button size */
+  border-radius: 50px; /* Makes it round */
+  font-weight: bold; /* Bold text */
+  text-decoration: none; /* Removes underline */
+  box-shadow: 0 0 20px rgba(56,189,248,0.5); /* Glow effect */
+  transition: 0.3s; /* Smooth animation */
+  }
+  
+  .floating-btn:hover { /* Hover effect */
+  transform: scale(1.1); /* Enlarges button slightly */
+  }
+  
